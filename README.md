@@ -6,6 +6,8 @@ Zákon upravuje postup slovenských orgánov pri vydávaní osôb medzi člensk�
 
 **Konsolidované znenie účinné od 1. 8. 2025** (znenie účinné ku dňu spracovania 8. 12. 2026; Slov-Lex neeviduje žiadne budúce znenie).
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 ## Zdroj
 
 - Znenie: [slov-lex.sk — 154/2010 Z. z., verzia 20250801](https://static.slov-lex.sk/static/SK/ZZ/2010/154/20250801.html)

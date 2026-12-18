@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 154/2010 Z. z. o európskom zatýkacom rozkaze
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Tento komentár vykladá **zákon o európskom zatýkacom rozkaze**, ktorý upravuje vydávanie osôb medzi členskými štátmi Európskej únie na trestné stíhanie a na výkon trestu odňatia slobody na základe zásady vzájomného uznávania súdnych rozhodnutí. Zákon nahradil predchádzajúci zákon č. 403/2004 Z. z. (§ 44) a preberá rámcové rozhodnutie Rady 2002/584/SVV o európskom zatykači a postupoch odovzdávania osôb medzi členskými štátmi, ako aj ďalšie akty Únie uvedené v prílohe č. 2 (§ 42).
 
 ## Základné údaje
