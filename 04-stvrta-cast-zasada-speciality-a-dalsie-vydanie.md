@@ -42,6 +42,16 @@ Odsek 5 umožňuje slovenským orgánom aj počas trvania zásady špeciality ro
 
 Príklad: Osoba vydaná pre lúpež je počas konania podozrivá z podvodu spáchaného pred vydaním. Ak sa nevzdala zásady špeciality, slovenský súd musí požiadať o dodatočný súhlas podľa § 32; dovtedy môže polícia vykonať len úkony podľa odseku 5.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Tdo/82/2019](https://www.nsud.sk/data/att/f76/515770.9ed4a6.pdf) — 6. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Tdo-82-2019.md)
+  > „Výnimky z uplatnenia zásady špeciality uvedené v § 31 ods. 2 písm. b) a c) zákona č. 154/2010 Z. z. o EZR sa týkajú jednak trestného stíhania vydanej osoby bez väzobného alebo iného obdobného obmedzenia osobnej slobody a jednak (zásadne) prípadu, keď podľa právnej kvalifikácie v príslušnej fáze konania neprichádza do úvahy uloženie trestu odňatia slobody (taký prípad podľa Trestného zákona nenastáva), resp. podľa zistených okolností neprichádza do úvahy obmedzenie osobnej slobody rozhodnutím o ochrannom opatrení. Ak však aj v neväzobnom stíhaní podľa predbežného posúdenia prichádza do úvahy obmedzenie osobnej slobody trestom alebo ochranným opatrením (nejde teda o prípad pokrytý výnimkou podľa § 31 ods. 2 písm. b) zákona č. 154/2010 Z. z. o EZR), účinky zásady špeciality nastávajú až vo vzťahu k výkonu tomu zodpovedajúceho meritórneho rozhodnutia, spojeného s obmedzením osobnej slobody (príp. vo väzobnom stíhaní také účinky nastávajú už vo vzťahu k výkonu skoršieho rozhodnutia o väzbe)“
+  >
+  > „Napriek tomu, že účinky zásady špeciality podľa predchádzajúcich viet nastávajú až vo vzťahu k výkonu rozhodnutia spojeného s obmedzením osobnej slobody, dodatočný súhlas je nutné získať najneskôr pred vydaním takého rozhodnutia (v prípravnom konaní alebo vo veci samej), nakoľko je potrebné vychádzať z premisy, že dodatočný súhlas nemusí byť udelený.“
+- *NS SR* [2Tdo/44/2015](https://www.nsud.sk/data/att/ac4/613220.c27ce3.pdf) — 25. 8. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Tdo-44-2015.md)
+  > „Rozsudkom Tretej komory súdneho dvora z 1. decembra 2008 vo veci C-388/08PPU … bola podrobne riešená zásada špeciality a otázka „iného trestného činu“ najmä v zmysle totožnosti skutku a v dôsledku toho i jeho právnej kvalifikácie. Európsky súd pre ľudské práva zrozumiteľne vyslovil, že pre posúdenie, či ide o „iný trestný čin“ nie je rozhodujúca jeho právna kvalifikácia (v každom členskom štáte môže byť a je iná), ale opis - obsah skutku. Zhodné pri zachovaní totožnosti skutku musí zostať konanie ako také, ktoré napĺňa znaky skutkovej podstaty trestného činu.“
+  *Poznámka:* Citovaný záver vo veci C-388/08 PPU vyslovil Súdny dvor EÚ, nie Európsky súd pre ľudské práva, ako sa uvádza v texte rozhodnutia.
+
 ### § 32 — Žiadosť o dodatočný súhlas
 
 **Znenie predpisu:**
@@ -61,6 +71,11 @@ Odsek 2 upravuje obsah a formu žiadosti. Musí obsahovať všetky informácie p
 Odsek 3 obsahuje zákonnú fikciu: za dodatočný súhlas podľa § 31 ods. 2 písm. g) sa považuje aj žiadosť vykonávajúceho štátu o prevzatie trestného stíhania vydanej osoby pre trestné činy spáchané na jeho území pred vydaním, ako aj trestné oznámenie podané vykonávajúcim štátom. Ak teda sám vykonávajúci štát iniciuje stíhanie v Slovenskej republike, bolo by neúčelné, aby Slovenská republika ešte žiadala jeho súhlas.
 
 Zrkadlovú úpravu, keď o dodatočný súhlas žiada slovenské orgány iný členský štát, obsahuje § 35 ods. 1 písm. a).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/3/2015](https://www.nsud.sk/data/att/80d/695154.5cd4dd.pdf) — 9. 6. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-3-2015.md)
+  > „O súhlas štátu pôvodu podľa § 16 ods. 1 písm. k/, § 21 ods. 2 písm. g/ zák. č. 549/2011 Z.z. v znení zákona č. 344/2012 Z.z. sa žiada pred rozhodovaním príslušného súdu o uznaní a výkone rozhodnutia justičného orgánu štátu pôvodu, a to vo vzťahu ku konkrétnemu už vedenému trestnému stíhaniu alebo výkonu trestu odsúdeného pre trestný čin spáchaný pred odovzdaním. V zmysle § 21 ods. 3 naposledy označeného zákona a § 31 ods. 2 písm. g), ods. 4, § 32 ods. 1, ods. 2 zák. č. 154/2010 Z.z. o európskom zatýkacom rozkaze v znení neskorších predpisov sa taká žiadosť príslušnému justičnému orgánu štátu pôvodu podáva prostredníctvom súdu (predsedu senátu a v prípravnom konaní na návrh prokurátora sudcu pre prípravne konanie), ktorý je (by bol) príslušný na vydanie európskeho zatýkacieho rozkazu v dotknutej veci.“
 
 ### § 33 — Žiadosť o súhlas s ďalším vydaním do iného členského štátu
 

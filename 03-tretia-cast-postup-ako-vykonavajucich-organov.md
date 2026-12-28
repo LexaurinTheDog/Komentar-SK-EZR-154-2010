@@ -148,6 +148,12 @@ Odsek 3 upravuje skončenie vydávacej väzby. Riadne končí dňom vydania osob
 
 Odsek 4 ukladá sudcovi informovať justičný orgán štátu pôvodu o dĺžke väzby na území Slovenskej republiky, pri výkone so súhlasom osoby (§ 21 ods. 2) prostredníctvom prokurátora. Táto informácia je dôležitá pre započítanie väzby do trestu v štáte pôvodu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urtos/4/2015](https://www.nsud.sk/data/att/73d/609209.730a67.pdf) — 23. 11. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urtos-4-2015.md)
+  > „Konanie o EZR nekončí právoplatnosťou rozhodnutia o výkone EZR, ale až samotnou realizáciou vydania vyžiadanej osoby do cudziny, čo logicky vyplýva nielen z toho, že vyžiadaná osoba je vo väzbe (súd musí rozhodovať o žiadostiach o prepustenie z väzby), ale aj z toho, že súd (po právoplatnosti rozhodnutia o výkone EZR) tiež zabezpečuje potrebné úkony smerujúce k vydaniu osoby v zmysle § 23 ods. 9 ZEZR a napokon i z toho, že súd musí podľa § 16 ods. 3 ZEZR rozhodnúť o prepustení vyžiadanej osoby z vydávacej väzby. Proces konania o EZR je zavŕšený až vykonaním finálneho úkonu a naplnením jeho účelu, ktorým je fyzické odovzdanie vyžiadanej osoby orgánom cudzieho štátu.“
+  *Poznámka:* Odkaz na § 23 ods. 9 sa vzťahuje na znenie zákona v čase rozhodnutia.
+
 ### § 17
 
 **Znenie predpisu:**
@@ -169,6 +175,11 @@ Odsek 3 určuje príslušnosť krajského súdu podľa obvodu, v ktorom je osoba
 Ustanovenie súvisí s odkladom vydania podľa § 29, ktorý umožňuje odložiť odovzdanie osoby do skončenia slovenského trestného stíhania alebo výkonu trestu, a s dočasným odovzdaním podľa § 30.
 
 Príklad: Vyžiadaná osoba vykonáva v Slovenskej republike trest za majetkovú trestnú činnosť a súčasne je na ňu doručený rozkaz iného členského štátu. Súd ju vezme do spočívajúcej vydávacej väzby; po skončení výkonu trestu nastúpi priamo do vydávacej väzby.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urtos/6/2016](https://www.nsud.sk/data/att/0d9/652550.10b348.pdf) — 14. 12. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Urtos-6-2016.md)
+  > „Len na dôvažok možno podotknúť, že ide o pozbavenie slobody podľa Čl. 5 ods. 1 písm. f/ Dohovoru o ochrane ľudských práv a základných slobôd, na ktoré sa (na rozdiel od písm. c/ tohto odseku) nevzťahujú práva podľa Čl. 5 ods. 3 Dohovoru. Vzhľadom na to, že vyžiadaná osoba sa aktuálne nachádza vo výkone trestu odňatia slobody, právoplatne uloženého slovenským súdom Krajský súd v Trnave správne a zákonne rozhodol o jej vzatí do vydávacej väzby, ktorá bude spočívať do vykonania tohto trestu, prípadne do podmienečného prepustenia z jeho výkonu (podľa § 17 ods. 1 zákona č. 154/2010 Z. z. o európskom zatýkacom rozkaze)“
 
 ### § 18
 
@@ -300,6 +311,11 @@ Odseky 5 a 6 upravujú výsledky tohto konania. Pri uznaní rozhodnutia súd inf
 
 Príklad: Slovenský občan odsúdený v inom členskom štáte vyhlási nesúhlas s výkonom trestu v cudzine. Štát pôvodu do 30 dní súhlasí s odovzdaním výkonu, súd rozsudok uzná a trest sa vykoná v Slovenskej republike.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urto/7/2020](https://www.nsud.sk/data/att/82b/505534.c23cea.pdf) — 27. 1. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Urto-7-2020.md)
+  > „Ustanoveniami § 21a zákona č. 154/2010 Z. z. o európskom zatykačom rozkaze sa v právnom poriadku Slovenskej republiky využila možnosť plynúca z čl. 4 bod 6 Rámcového rozhodnutia Rady 2002/584/SVV z 13. júna 2002. Na základe tohto čl. 4 bod 6 vykonávajúci súdny orgán môže odmietnuť vykonať európsky zatykač, ak európsky zatykač bol vydanýpre účely výkonu trestu alebo ochranného opatrenia, ak sa požadovaná osoba zdržiavaalebo je štátnym občanom, alebo má trvalý pobyt vo vykonávajúcom členskom štáte a tento štát sa zaviaže, že vykoná rozsudok alebo ochranné opatrenie v súlade so svojimi vnútroštátnymi právnymi predpismi.“
+
 ### § 22 — Rozhodnutie súdu o výkone európskeho zatýkacieho rozkazu
 
 **Znenie predpisu:**
@@ -387,6 +403,11 @@ Odsek 3 upravuje rozsudky v neprítomnosti. Súd môže odmietnuť výkon rozkaz
 Odsek 4 výslovne vylučuje štátne občianstvo ako dôvod odmietnutia; to isté platí pre osoby, ktorým medzinárodné právo priznáva rovnaké zaobchádzanie. Ochranu vlastných občanov pri výkone trestu zabezpečuje iný mechanizmus – § 19 ods. 4 a § 21a.
 
 Príklad: Rozkaz sa týka podvodu spáchaného prostredníctvom internetu, pričom páchateľ konal z územia Slovenskej republiky. Súd môže podľa odseku 2 písm. f) odmietnuť vykonanie a vec ponechať slovenským orgánom, ak je to vhodnejšie z hľadiska dôkazov a postavenia poškodených.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/1/2021](https://www.nsud.sk/data/att/90f/505664.7c28dd.pdf) — 26. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-1-2021.md)
+  > „Zároveň je potrebné poukázať na to, že dôvody odmietnutia uznania a výkonu rozhodnutia podľa § 16 ods. 1 písm. j) zákona o uznávaní a výkone rozhodnutí sú totožné s dôvodmi odmietnutia výkonu európskeho zatýkacieho rozkazu podľa § 23 ods. 3 zákona č. 154/2010 Z. z., pričom v oboch prípadoch ide o situáciu, keď z osvedčenia, resp. z európskeho zatýkacieho rozkazu vyplýva, že dotknutá osoba sa osobne nezúčastnila konania, ktoré viedlo k vydaniu rozhodnutia“
 
 ### § 24 — Lehoty na prijatie rozhodnutia
 

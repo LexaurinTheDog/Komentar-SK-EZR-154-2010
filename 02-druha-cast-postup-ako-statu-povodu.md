@@ -54,6 +54,11 @@ Odseky 4 až 7 upravujú formu a obsah. Rozkaz sa vyhotovuje na formulári podľ
 
 Odseky 8 až 10 upravujú postup po vydaní: zaslanie podľa § 36, rovnopis ministerstvu spravodlivosti a útvaru SIRENE (prípadne útvaru INTERPOL), v prípravnom konaní aj prokurátorovi; preklad do jazyka podľa § 37 prekladateľom podľa zákona č. 382/2004 Z. z. (poznámka [5]) bezodkladne po zistení pobytu alebo zadržaní osoby. Odsek 10 zabezpečuje právo na tzv. dvojité zastúpenie: ak vyžiadaná osoba nemá na Slovensku obhajcu a uplatní právo zvoliť si ho, súd jej prostredníctvom orgánu vykonávajúceho štátu poskytne zoznam obhajcov vedený Slovenskou advokátskou komorou, pričom sa nepoužije § 40 ods. 2 Trestného poriadku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/7/2017](https://obcan.justice.sk/content/public/item/34fb12e2-d5e1-4336-9635-fd1dbc1bbd5f) — 30. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-7-2017.md)
+  > „Z citovaného ustanovenia vyplýva, že posúdenie splnenia zákonných podmienok na vydanie európskeho zatýkacieho rozkazu prináleží súdu resp. sudcovi pre prípravné konanie, ktorý rozhoduje na základe návrhu podaného prokurátorom. Pokiaľ teda prokurátor zistí skutočností nasvedčujúce tomu, že sú splnené zákonom stanovené podmienky v zmysle § 5 cit. zákona je povinný takýto návrh podať, pričom o dôvodnosti tohto návrhu resp. o splnení zákonných podmienok rozhoduje súd.“
+
 ### § 6 — Strata platnosti európskeho zatýkacieho rozkazu
 
 **Znenie predpisu:**
