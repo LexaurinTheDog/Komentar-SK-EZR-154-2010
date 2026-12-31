@@ -56,7 +56,7 @@ Odseky 8 až 10 upravujú postup po vydaní: zaslanie podľa § 36, rovnopis min
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Sžo/7/2017](https://obcan.justice.sk/content/public/item/34fb12e2-d5e1-4336-9635-fd1dbc1bbd5f) — 30. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-7-2017.md)
+- *NS SR* [5Sžo/7/2017](https://obcan.justice.sk/content/public/item/34fb12e2-d5e1-4336-9635-fd1dbc1bbd5f) — 30. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-7-2017.md)
   > „Z citovaného ustanovenia vyplýva, že posúdenie splnenia zákonných podmienok na vydanie európskeho zatýkacieho rozkazu prináleží súdu resp. sudcovi pre prípravné konanie, ktorý rozhoduje na základe návrhu podaného prokurátorom. Pokiaľ teda prokurátor zistí skutočností nasvedčujúce tomu, že sú splnené zákonom stanovené podmienky v zmysle § 5 cit. zákona je povinný takýto návrh podať, pričom o dôvodnosti tohto návrhu resp. o splnení zákonných podmienok rozhoduje súd.“
 
 ### § 6 — Strata platnosti európskeho zatýkacieho rozkazu

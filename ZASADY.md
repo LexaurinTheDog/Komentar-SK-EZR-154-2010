@@ -8,13 +8,18 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [154/2010 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2010/154/)
 
-Vyťažených bolo 8 judikatúrnych téz z 8 miestnych rozhodnutí.
+Vyťažených bolo 9 judikatúrnych téz z 9 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
+### [§ 4 — Rozsah použitia európskeho zatýkacieho rozkazu](01-prva-cast-zakladne-ustanovenia.md#jud-sk-4-iii-us-28-2021)
+
+- *ÚS SR* [III. ÚS 28/2021](judikatura/US-SR-III-US-28-2021.md) ([plný text](https://www.ustavnysud.sk/docDownload/296a8da5-8aa2-4519-8a5f-26190b0e55fe)) — 28. 1. 2021, uznesenie
+  > „Stalo sa tak z dôvodu vydania uznesenia najvyššieho súdu sp. zn. 3 To 5/2018 z 29. júla 2020, ktorým bolo ukončené odvolacie konanie, po ukončení ktorého vznikol nový dôvod na vydanie európskeho zatýkacieho rozkazu [podľa § 4 ods. 1 písm. b) zákona č. 154/2010 Z. z.] spočívajúci v tom, že sťažovateľ sa vyhýbal výkonu už uloženého trestu odňatia slobody.“
+
 ### [§ 5 — Vydanie európskeho zatýkacieho rozkazu](02-druha-cast-postup-ako-statu-povodu.md)
 
-- *NS SR* [5Sžo/7/2017](judikatura/NS-SR-5Sžo-7-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/34fb12e2-d5e1-4336-9635-fd1dbc1bbd5f)) — 30. 5. 2019, rozsudok, citovaná pasáž
+- *NS SR* [5Sžo/7/2017](judikatura/NS-SR-5Sžo-7-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/34fb12e2-d5e1-4336-9635-fd1dbc1bbd5f)) — 30. 5. 2019, uznesenie, citovaná pasáž
   > „Z citovaného ustanovenia vyplýva, že posúdenie splnenia zákonných podmienok na vydanie európskeho zatýkacieho rozkazu prináleží súdu resp. sudcovi pre prípravné konanie, ktorý rozhoduje na základe návrhu podaného prokurátorom. Pokiaľ teda prokurátor zistí skutočností nasvedčujúce tomu, že sú splnené zákonom stanovené podmienky v zmysle § 5 cit. zákona je povinný takýto návrh podať, pričom o dôvodnosti tohto návrhu resp. o splnení zákonných podmienok rozhoduje súd.“
 
 ### [§ 16](03-tretia-cast-postup-ako-vykonavajucich-organov.md)

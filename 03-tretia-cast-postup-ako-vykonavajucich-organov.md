@@ -122,6 +122,14 @@ Príklad: Osoba bola zadržaná na základe záznamu 1. marca. Ak originál rozk
 
 #### Vydávacia väzba
 
+**Zabezpečenie prítomnosti zadržanej osoby.** Pri hodnotení potreby predbežnej väzby súd prihliadol na to, že zadržaný sa dlhodobo nezdržiaval v mieste trvalého pobytu a pracoval v inom štáte, než ktorý vydal rozkaz. Tieto okolnosti podľa súdu zakladali obavu zo zmarenia účelu rozkazu. Začiatok väzby súd spojil s okamihom skutočného obmedzenia osobnej slobody. Lehotu na rozhodnutie súdu podľa vtedajšieho odseku 2 posudzoval od odovzdania zadržanej osoby.
+
+*NS SR, uznesenie zo dňa 13. 10. 2010, [3 Tost 28/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=1933).*
+
+**Obava zo zmarenia účelu konania.** Vyžiadaná osoba vysvetľovala svoju nečinnosť tým, že listinám v angličtine nerozumela, a ponúkala, že zostane u družky. Najvyšší súd vychádzal z toho, že na predvolania nereagovala, v štáte pôvodu sa už nezdržiavala a nebola ochotná komunikovať s jeho justičnými orgánmi. Z toho vyvodil obavu z vyhýbania sa konaniu a potrebu zabezpečiť jej prítomnosť na Slovensku. Sťažnosť proti predbežnej väzbe zamietol.
+
+*NS SR, uznesenie zo dňa 30. 9. 2015, [2 Tost 33/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=46399).*
+
 ### § 16
 
 **Znenie predpisu:**
@@ -153,6 +161,10 @@ Odsek 4 ukladá sudcovi informovať justičný orgán štátu pôvodu o dĺžke 
 - *NS SR* [3Urtos/4/2015](https://www.nsud.sk/data/att/73d/609209.730a67.pdf) — 23. 11. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urtos-4-2015.md)
   > „Konanie o EZR nekončí právoplatnosťou rozhodnutia o výkone EZR, ale až samotnou realizáciou vydania vyžiadanej osoby do cudziny, čo logicky vyplýva nielen z toho, že vyžiadaná osoba je vo väzbe (súd musí rozhodovať o žiadostiach o prepustenie z väzby), ale aj z toho, že súd (po právoplatnosti rozhodnutia o výkone EZR) tiež zabezpečuje potrebné úkony smerujúce k vydaniu osoby v zmysle § 23 ods. 9 ZEZR a napokon i z toho, že súd musí podľa § 16 ods. 3 ZEZR rozhodnúť o prepustení vyžiadanej osoby z vydávacej väzby. Proces konania o EZR je zavŕšený až vykonaním finálneho úkonu a naplnením jeho účelu, ktorým je fyzické odovzdanie vyžiadanej osoby orgánom cudzieho štátu.“
   *Poznámka:* Odkaz na § 23 ods. 9 sa vzťahuje na znenie zákona v čase rozhodnutia.
+
+**Vydávacia väzba po rozhodnutí o výkone rozkazu.** Pri postupe podľa § 16 ods. 2 v znení k 16. 5. 2017 súd vychádzal z účelu zabezpečiť odovzdanie osoby. Dovtedajšia dobrovoľná účasť na úkonoch nezmenila jeho záver o nevyhnutnosti väzby v tomto štádiu. Samostatne však preskúmal, či už nenastali okolnosti vyžadujúce prepustenie podľa odseku 3 v spojení s § 25 ods. 1 a 3.
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
 
 ### § 17
 
@@ -348,6 +360,14 @@ Odsek 7 obmedzuje prípustnosť sťažnosti. Vyžiadaná osoba môže podať sť
 
 Príklad: Vyžiadaná osoba namieta, že trest za ten istý skutok už vykonala v inom členskom štáte (§ 23 ods. 1 písm. b)). Tento dôvod môže uplatniť sťažnosťou; námietka premlčania podľa § 23 ods. 2 písm. b) by však sťažnosť osoby neodôvodňovala.
 
+**Kedy už netreba opakovať žiadosť o informácie.** Krajský súd sa prostredníctvom prokuratúry výslovne pýtal rakúskych orgánov na okolnosti, ktoré by svedčili o obzvlášť surovom alebo trýznivom spôsobe činu. Odpoveď obsahovala iba stručné údaje bez bližšieho vysvetlenia. Najvyšší súd považoval postup podľa ods. 1 za dostatočný. Od skutku uplynulo takmer devätnásť rokov a štát pôvodu mohol podrobnosti o zraneniach poskytnúť napríklad z pitevnej správy. Za týchto okolností súd nemusel otázky opakovať dovtedy, kým by získal podklad na odovzdanie vyžiadanej osoby.
+
+*NS SR, uznesenie zo dňa 28. 6. 2017, [5Tost/21/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=69770), ECLI:SK:NSSR:2017:9017200104.1.*
+
+**Prípustnosť sťažnosti vyžiadanej osoby.** Pri preskúmaní výroku o výkone rozkazu súd podľa § 22 ods. 7 v znení k 16. 5. 2017 zisťoval, či vyžiadaná osoba uplatnila niektorý z dôvodov uvedených v § 23 ods. 1. V jej konkrétnych námietkach taký dôvod nenašiel. Tento záver sa týkal sťažnosti vyžiadanej osoby. V tom istom ustanovení zákon osobitne upravoval sťažnosť prokurátora.
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
+
 ### § 23 — Odmietnutie vykonania európskeho zatýkacieho rozkazu
 
 **Znenie predpisu:**
@@ -408,6 +428,18 @@ Príklad: Rozkaz sa týka podvodu spáchaného prostredníctvom internetu, prič
 
 - *NS SR* [2Urto/1/2021](https://www.nsud.sk/data/att/90f/505664.7c28dd.pdf) — 26. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-1-2021.md)
   > „Zároveň je potrebné poukázať na to, že dôvody odmietnutia uznania a výkonu rozhodnutia podľa § 16 ods. 1 písm. j) zákona o uznávaní a výkone rozhodnutí sú totožné s dôvodmi odmietnutia výkonu európskeho zatýkacieho rozkazu podľa § 23 ods. 3 zákona č. 154/2010 Z. z., pričom v oboch prípadoch ide o situáciu, keď z osvedčenia, resp. z európskeho zatýkacieho rozkazu vyplýva, že dotknutá osoba sa osobne nezúčastnila konania, ktoré viedlo k vydaniu rozhodnutia“
+
+**Premlčanie a právna kvalifikácia skutku.** Najvyšší súd vychádzal zo skoršieho Trestného zákona účinného v čase skutku, ktorý bol pre vyžiadanú osobu priaznivejší. Poskytnuté informácie a fotografie podľa neho nepreukazovali obzvlášť surový alebo trýznivý spôsob činu. Pri základnej skutkovej podstate vraždy podľa § 219 ods. 1 zákona č. 140/1961 Zb. preto vychádzal z desaťročnej premlčacej doby. Do 9. septembra 2008 nezistil úkon rakúskych justičných orgánov, ktorý by ju prerušil. **Poznámka k odkazu v rozhodnutí.** Pri opise uznesenia krajského súdu sa uvádza ods. 1 písm. a), ktoré sa v rozhodnom znení týkalo amnestie. Odôvodnenie sa zaoberá premlčaním podľa písm. e), ktoré vyžadovalo aj právomoc slovenských orgánov na trestné stíhanie.
+
+*NS SR, uznesenie zo dňa 28. 6. 2017, [5Tost/21/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=69770), ECLI:SK:NSSR:2017:9017200104.1.*
+
+**Rozsah prieskumu výroku o výkone rozkazu.** Súd v tejto veci nepodradil uvádzané osobné a zdravotné okolnosti pod dôvody podľa § 23 ods. 1 v znení k 16. 5. 2017. Sťažnosť vyžiadanej osoby v tejto časti zamietol pre neprípustnosť. Pri preskúmaní samostatného výroku o väzbe sa zdravotnými námietkami zaoberal aj vecne.
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
+
+**Dosah porovnania s uznávaním rozsudku vydaného v neprítomnosti.** V uznesení 2Urto/1/2021 rozhodoval Najvyšší súd o uznaní a výkone talianskeho rozsudku. Údaje z európskeho zatýkacieho rozkazu o zastúpení na pojednávaní porovnal s osvedčením a rozsudkom. Pri čítaní citovanej pasáže o zhode dôvodov treba rozlíšiť následky podľa znenia predpisov k 26. 1. 2021. Podľa § 23 ods. 3 súd pri splnení podmienok môže výkon rozkazu odmietnuť. Podľa § 16 ods. 1 písm. j) zákona č. 549/2011 Z. z. ide pri naplnení dôvodu o povinné odmietnutie uznania a výkonu rozhodnutia. Písmeno d) v § 23 ods. 3 upravuje ďalšiu výnimku z možnosti odmietnutia pri splnení podmienok doručenia a poučenia po odovzdaní. V posudzovanej veci bolo rozhodujúce zastúpenie v pôvodnom konaní.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [2Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124691), ECLI:SK:NSSR:2021:7020200494.1.*
 
 ### § 24 — Lehoty na prijatie rozhodnutia
 

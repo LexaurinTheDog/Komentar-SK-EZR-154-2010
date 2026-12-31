@@ -199,3 +199,15 @@ Odseky 3 až 5 zakotvujú výnimku z obojstrannej trestnosti pre zoznam tridsiat
 Odsek 6 umožňuje tzv. akcesorické vydanie: ak aspoň jeden z viacerých trestných činov spĺňa podmienky odsekov 1 až 5, rozkaz možno vydať alebo vykonať aj pre ostatné činy či tresty, ktoré by inak samostatne nedosahovali požadovanú výmeru. Odsek 7 priznáva rozkazu na území Slovenskej republiky rovnaké účinky ako príkazu na zatknutie podľa § 73 Trestného poriadku (poznámka [3]).
 
 Príklad: Štát pôvodu žiada vydanie pre podvod so sadzbou do piatich rokov a súčasne pre drobnú krádež so sadzbou do šiestich mesiacov. Podvod patrí do kategórie podľa odseku 4 písm. h) a sadzba presahuje tri roky; vďaka odseku 6 možno rozkaz vykonať aj vo vzťahu ku krádeži.
+
+<a name="jud-sk-4-iii-us-28-2021"></a>
+
+**Zmena účelu rozkazu po skončení odvolacieho konania.** Júnový rozkaz smeroval k trestnému stíhaniu. Po zamietnutí odvolania 29. 7. 2020 najvyšší súd pôvodný rozkaz odvolal. Nový rozkaz z 30. 7. 2020 súvisel s vyhýbaním sa výkonu už uloženého trestu. Ústavný súd spojil zásah do práv sťažovateľa predovšetkým so vzatím do predbežnej väzby na základe nového rozkazu. Pri júnovom zadržaní k takej väzbe nedošlo a sťažovateľ nepredložil nadväzujúce rozhodnutia českých súdov. Ústavný súd sťažnosť odmietol ako zjavne neopodstatnenú.
+
+> „Stalo sa tak z dôvodu vydania uznesenia najvyššieho súdu sp. zn. 3 To 5/2018 z 29. júla 2020, ktorým bolo ukončené odvolacie konanie, po ukončení ktorého vznikol nový dôvod na vydanie európskeho zatýkacieho rozkazu [podľa § 4 ods. 1 písm. b) zákona č. 154/2010 Z. z.] spočívajúci v tom, že sťažovateľ sa vyhýbal výkonu už uloženého trestu odňatia slobody.“
+
+*ÚS SR, uznesenie [III. ÚS 28/2021](https://www.ustavnysud.sk/docDownload/296a8da5-8aa2-4519-8a5f-26190b0e55fe) z 28. 1. 2021, ECLI:SK:USSR:2021:3.US.28.2021.1, výrok a body 24 až 27.* · [Karta rozhodnutia](judikatura/US-SR-III-US-28-2021.md)
+
+**Zaradenie činu štátom pôvodu a slovenská kvalifikácia.** Štát pôvodu zaradil skutok týkajúci sa nezaplateného cla do kategórie podvodu podľa odseku 4 písm. h). Podľa zistenia Najvyššieho súdu horná hranica trestu v štáte pôvodu dosahovala najmenej sedem rokov, čím presahovala trojročnú hranicu podľa odseku 3. Súd preto nepovažoval skúmanie trestnosti činu podľa slovenského práva za potrebné, hoci uviedol aj možnú kvalifikáciu podľa § 254 Trestného zákona.
+
+*NS SR, uznesenie zo dňa 30. 9. 2015, [2 Tost 33/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=46399).*
