@@ -52,6 +52,14 @@ Príklad: Osoba vydaná pre lúpež je počas konania podozrivá z podvodu spác
   > „Rozsudkom Tretej komory súdneho dvora z 1. decembra 2008 vo veci C-388/08PPU … bola podrobne riešená zásada špeciality a otázka „iného trestného činu“ najmä v zmysle totožnosti skutku a v dôsledku toho i jeho právnej kvalifikácie. Európsky súd pre ľudské práva zrozumiteľne vyslovil, že pre posúdenie, či ide o „iný trestný čin“ nie je rozhodujúca jeho právna kvalifikácia (v každom členskom štáte môže byť a je iná), ale opis - obsah skutku. Zhodné pri zachovaní totožnosti skutku musí zostať konanie ako také, ktoré napĺňa znaky skutkovej podstaty trestného činu.“
   *Poznámka:* Citovaný záver vo veci C-388/08 PPU vyslovil Súdny dvor EÚ, nie Európsky súd pre ľudské práva, ako sa uvádza v texte rozhodnutia.
 
+**Vzdanie sa ochrany po vydaní v konkrétnom konaní.** Pred britským justičným orgánom sa obvinený zásady špeciality nevzdal. Na hlavnom pojednávaní 15. októbra 2018 však výslovne vztiahol vzdanie sa ochrany na vec 1T/39/2015. NS vychádzal zo zápisnice o tomto úkone a uplatnil výnimku podľa odseku 2 písm. f). Dovolanie ministra spravodlivosti odmietol.
+
+*NS SR, uznesenie zo dňa 14. 10. 2020, [3Tdo/32/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123490), ECLI:SK:NSSR:2020:7115010879.1.*
+
+**Medze vyhlásenia urobeného v inom spise.** V konaní 4T/33/2015 predseda senátu obvineného o špecialite nepoučil a nezisťoval, či sa jej vzdáva. NS preveril aj pripojené spisy. Výslovné vyhlásenie z iného hlavného pojednávania sa vzťahovalo iba na vec 1T/39/2015. Prekážku v preskúmavanej veci teda neodstránilo.
+
+*NS SR, rozsudok zo dňa 14. 10. 2020, [3Tdo/52/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123492), ECLI:SK:NSSR:2020:7115010737.1.*
+
 ### § 32 — Žiadosť o dodatočný súhlas
 
 **Znenie predpisu:**
@@ -76,6 +84,14 @@ Zrkadlovú úpravu, keď o dodatočný súhlas žiada slovenské orgány iný č
 
 - *NS SR* [2Urto/3/2015](https://www.nsud.sk/data/att/80d/695154.5cd4dd.pdf) — 9. 6. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-3-2015.md)
   > „O súhlas štátu pôvodu podľa § 16 ods. 1 písm. k/, § 21 ods. 2 písm. g/ zák. č. 549/2011 Z.z. v znení zákona č. 344/2012 Z.z. sa žiada pred rozhodovaním príslušného súdu o uznaní a výkone rozhodnutia justičného orgánu štátu pôvodu, a to vo vzťahu ku konkrétnemu už vedenému trestnému stíhaniu alebo výkonu trestu odsúdeného pre trestný čin spáchaný pred odovzdaním. V zmysle § 21 ods. 3 naposledy označeného zákona a § 31 ods. 2 písm. g), ods. 4, § 32 ods. 1, ods. 2 zák. č. 154/2010 Z.z. o európskom zatýkacom rozkaze v znení neskorších predpisov sa taká žiadosť príslušnému justičnému orgánu štátu pôvodu podáva prostredníctvom súdu (predsedu senátu a v prípravnom konaní na návrh prokurátora sudcu pre prípravne konanie), ktorý je (by bol) príslušný na vydanie európskeho zatýkacieho rozkazu v dotknutej veci.“
+
+**Dodatočný súhlas v štádiu odvolania.** Prvostupňový rozsudok bol vyhlásený ešte pred vydaním obvineného na výkon trestu v inej veci. Pri rozhodovaní o odvolaní už bolo potrebné zohľadniť rozsah vydania. NS po zrušení odvolacieho uznesenia uložil krajskému súdu postupovať podľa § 32 a ďalší postup prispôsobiť odpovedi dožiadaného orgánu.
+
+*NS SR, rozsudok zo dňa 14. 10. 2020, [3Tdo/50/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123491), ECLI:SK:NSSR:2020:7212011691.1.*
+
+**Obmedzenie osobnej slobody pre skorší skutok.** Skutok z mája 2014 predchádzal vydaniu na výkon trestu v inej veci. NS pri zrušení odsudzujúceho rozsudku obvineného do väzby nevzal. Poukázal na prekážku podľa odseku 1 a okresnému súdu uložil postupovať podľa odsekov 1 a 2. Ďalšie úvahy o treste výslovne podmienil získaním dodatočného súhlasu.
+
+*NS SR, rozsudok zo dňa 14. 10. 2020, [3Tdo/52/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123492), ECLI:SK:NSSR:2020:7115010737.1.*
 
 ### § 33 — Žiadosť o súhlas s ďalším vydaním do iného členského štátu
 
